@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { THEMES } from "./themes";
 import { GENERAL, type Doc, type Limits, type Question } from "./types";
 
 // Fayllar build paytida oʻqiladi. Xato boʻlsa build toʻxtaydi va saytda oldingi versiya qoladi.
@@ -35,8 +36,8 @@ function readLimits(value: unknown, at: string): Limits {
 export function getSettings() {
   const raw = readJson("sozlamalar.json");
   const theme = str(raw.rang_rejimi);
-  if (!["auto", "light", "dark", "green"].includes(theme))
-    fail('sozlamalar.json: "rang_rejimi" auto, light, dark yoki green boʻlishi kerak');
+  if (!["auto", ...THEMES].includes(theme))
+    fail('sozlamalar.json: "rang_rejimi" auto, light, grey, green yoki dark boʻlishi kerak');
   const docs = isObject(raw.hujjatlar) ? raw.hujjatlar : {};
   return {
     theme,

@@ -8,6 +8,11 @@
   --bg: #e9f2ea; --surface: #f9fcf9; --ink: #14251a; --muted: #4a5f51; --line: #c5d6c9; --control: #718876;
   --accent: #1c6340;
 }
+:root[data-theme="grey"] {
+  --bg: #cdd0d4; --surface: #dbdde0; --ink: #23272c; --muted: #474d55; --line: #b3b8be; --control: #666d76;
+  --accent: #2c4a6b;
+  --good: #16502f; --good-bg: #bfd9c9; --bad: #85201c; --bad-bg: #e6cac7;
+}
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #11161d; --surface: #1a212b; --ink: #e7ebf0; --muted: #a0abb9; --line: #303a47; --control: #748193;
@@ -48,6 +53,21 @@ button.secondary, .button.secondary { background: transparent; color: var(--ink)
 button:disabled { opacity: .5; cursor: default; }
 
 input[type="radio"] { width: 1.15rem; height: 1.15rem; margin: 0; flex: none; accent-color: var(--accent); }
+
+/* Rang rejimi */
+.top { max-width: 60rem; margin: 0 auto; padding: .5rem 1rem 0; display: flex; justify-content: flex-end; }
+.top + .wrap { padding-top: .5rem; }
+.themes { position: relative; }
+.themes button { background: transparent; color: var(--ink); border-color: transparent; font-weight: 400; }
+.themes .themes-toggle { width: 2.75rem; padding: 0; justify-content: center; }
+.themes button:hover, .themes-toggle[aria-expanded="true"] { background: var(--line); }
+.themes-menu {
+  position: absolute; right: 0; top: calc(100% + .25rem); z-index: 2; display: grid; min-width: 11rem; padding: .3rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 24px rgb(0 0 0 / .18);
+}
+.themes-menu button { gap: .6rem; padding: .4rem .7rem; }
+.themes-menu button[aria-pressed="true"] { color: var(--accent); font-weight: 600; }
+.tick { margin-left: auto; }
 
 /* Bosh sahifa */
 .general {
