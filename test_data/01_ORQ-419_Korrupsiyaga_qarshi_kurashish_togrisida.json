@@ -1,0 +1,387 @@
+{
+  "id": "orq-419",
+  "nomi": "“Korrupsiyaga qarshi kurashish toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuni (2017-yil 3-yanvar, OʻRQ-419-son)",
+  "savollar_soni": 38,
+  "savollar": [
+    {
+      "id": "orq-419-1",
+      "savol": "“Korrupsiyaga qarshi kurashish toʻgʻrisida”gi Qonun qachon va qaysi raqam bilan imzolangan?",
+      "togri_javob": "2017-yil 3-yanvar, OʻRQ-419-son",
+      "xato_javoblar": [
+        "2016-yil 24-noyabr, OʻRQ-419-son",
+        "2017-yil 3-yanvar, OʻRQ-491-son",
+        "2016-yil 13-dekabr, OʻRQ-414-son"
+      ]
+    },
+    {
+      "id": "orq-419-2",
+      "savol": "Qonun Qonunchilik palatasi tomonidan qachon qabul qilingan?",
+      "togri_javob": "2016-yil 24-noyabrda",
+      "xato_javoblar": [
+        "2016-yil 13-dekabrda",
+        "2017-yil 3-yanvarda",
+        "2016-yil 1-noyabrda"
+      ]
+    },
+    {
+      "id": "orq-419-3",
+      "savol": "Qonun Senat tomonidan qachon maʼqullangan?",
+      "togri_javob": "2016-yil 13-dekabrda",
+      "xato_javoblar": [
+        "2016-yil 24-noyabrda",
+        "2017-yil 3-yanvarda",
+        "2016-yil 30-dekabrda"
+      ]
+    },
+    {
+      "id": "orq-419-4",
+      "savol": "Qonunga koʻra “korrupsiya” tushunchasi qanday taʼriflanadi?",
+      "togri_javob": "Shaxsning oʻz mansab yoki xizmat mavqeyidan shaxsiy manfaatlarini yoxud oʻzga shaxslarning manfaatlarini koʻzlab moddiy yoki nomoddiy naf olish maqsadida qonunga xilof ravishda foydalanishi, xuddi shuningdek bunday nafni qonunga xilof ravishda taqdim etish",
+      "xato_javoblar": [
+        "Faqat mansabdor shaxs tomonidan pora olish",
+        "Davlat mulkini talon-toroj qilish va oʻzlashtirish",
+        "Shaxsning xizmat majburiyatlarini lozim darajada bajarmasligi natijasida davlatga zarar yetkazishi"
+      ]
+    },
+    {
+      "id": "orq-419-5",
+      "savol": "“Korrupsiyaga oid huquqbuzarlik” deganda nima tushuniladi?",
+      "togri_javob": "Korrupsiya alomatlariga ega boʻlgan, sodir etilganligi uchun qonunchilikda javobgarlik nazarda tutilgan qilmish",
+      "xato_javoblar": [
+        "Faqat Jinoyat kodeksida nazarda tutilgan pora olish jinoyati",
+        "Odob-axloq qoidalarining har qanday buzilishi",
+        "Manfaatlar toʻqnashuvi toʻgʻrisida xabar bermaslik"
+      ]
+    },
+    {
+      "id": "orq-419-6",
+      "savol": "Qonunga koʻra manfaatlar toʻqnashuvining qanday turlari farqlanadi?",
+      "togri_javob": "Mavjud va ehtimoliy manfaatlar toʻqnashuvi",
+      "xato_javoblar": [
+        "Bevosita va bilvosita manfaatlar toʻqnashuvi",
+        "Moddiy va nomoddiy manfaatlar toʻqnashuvi",
+        "Ichki va tashqi manfaatlar toʻqnashuvi"
+      ]
+    },
+    {
+      "id": "orq-419-7",
+      "savol": "Quyidagilardan qaysi biri Qonunda korrupsiyaga qarshi kurashishning asosiy prinsiplari qatorida koʻrsatilgan?",
+      "togri_javob": "Javobgarlikning muqarrarligi",
+      "xato_javoblar": [
+        "Aybsizlik prezumpsiyasi",
+        "Raqobatbardoshlik",
+        "Markazlashtirish"
+      ]
+    },
+    {
+      "id": "orq-419-8",
+      "savol": "Qaysi prinsip korrupsiyaga qarshi kurashishning asosiy prinsiplari qatoriga KIRMAYDI?",
+      "togri_javob": "Iqtisodiy samaradorlik",
+      "xato_javoblar": [
+        "Ochiqlik va shaffoflik",
+        "Tizimlilik",
+        "Davlat va fuqarolik jamiyatining hamkorligi"
+      ]
+    },
+    {
+      "id": "orq-419-9",
+      "savol": "Agar xalqaro shartnomada korrupsiyaga qarshi kurashish toʻgʻrisidagi qonunchilikdagidan boshqacha qoidalar belgilangan boʻlsa, qaysi qoidalar qoʻllaniladi?",
+      "togri_javob": "Xalqaro shartnoma qoidalari",
+      "xato_javoblar": [
+        "Milliy qonunchilik qoidalari",
+        "Qaysi biri keyinroq qabul qilingan boʻlsa, oʻsha qoidalar",
+        "Vazirlar Mahkamasi belgilagan qoidalar"
+      ]
+    },
+    {
+      "id": "orq-419-10",
+      "savol": "Korrupsiyaga qarshi kurashish boʻyicha Milliy kengashning tarkibi kim tomonidan tasdiqlanadi?",
+      "togri_javob": "Oʻzbekiston Respublikasi Prezidenti",
+      "xato_javoblar": [
+        "Oliy Majlis Senati",
+        "Vazirlar Mahkamasi",
+        "Korrupsiyaga qarshi kurashish agentligi direktori"
+      ]
+    },
+    {
+      "id": "orq-419-11",
+      "savol": "Milliy kengash raisi kim hisoblanadi?",
+      "togri_javob": "Oliy Majlis Senatining raisi",
+      "xato_javoblar": [
+        "Oliy Majlis Qonunchilik palatasining Spikeri",
+        "Bosh prokuror",
+        "Korrupsiyaga qarshi kurashish agentligi direktori"
+      ]
+    },
+    {
+      "id": "orq-419-12",
+      "savol": "Milliy kengash raisining oʻrinbosari kim hisoblanadi?",
+      "togri_javob": "Oliy Majlis Qonunchilik palatasi Spikerining oʻrinbosari",
+      "xato_javoblar": [
+        "Senat raisining oʻrinbosari",
+        "Bosh prokurorning oʻrinbosari",
+        "Adliya vaziri"
+      ]
+    },
+    {
+      "id": "orq-419-13",
+      "savol": "Milliy kengashning ishchi organi qaysi tashkilot?",
+      "togri_javob": "Oʻzbekiston Respublikasi Korrupsiyaga qarshi kurashish agentligi",
+      "xato_javoblar": [
+        "Oʻzbekiston Respublikasi Bosh prokuraturasi",
+        "Oʻzbekiston Respublikasi Adliya vazirligi",
+        "Prezident Administratsiyasining Komplayens xizmati"
+      ]
+    },
+    {
+      "id": "orq-419-14",
+      "savol": "Milliy kengash oʻz vakolatiga kiradigan masalalarni, qoida tariqasida, qanday davriylikda majlisda koʻrib boradi?",
+      "togri_javob": "Har chorakda",
+      "xato_javoblar": [
+        "Har oyda",
+        "Har yarim yilda",
+        "Yiliga bir marta"
+      ]
+    },
+    {
+      "id": "orq-419-15",
+      "savol": "Milliy kengash majlisi qanday holatda vakolatli hisoblanadi?",
+      "togri_javob": "Aʼzolarining yarmidan koʻpi ishtirok etgan taqdirda",
+      "xato_javoblar": [
+        "Aʼzolarining kamida uchdan ikki qismi ishtirok etganda",
+        "Aʼzolarining kamida uchdan biri ishtirok etganda",
+        "Rais va uning oʻrinbosari ishtirok etganda"
+      ]
+    },
+    {
+      "id": "orq-419-16",
+      "savol": "Korrupsiyaga qarshi kurashish agentligi har yili qanday hujjat tayyorlab, Prezident va Oliy Majlis palatalariga kiritadi?",
+      "togri_javob": "Korrupsiyaga qarshi kurashish toʻgʻrisida milliy maʼruza",
+      "xato_javoblar": [
+        "Korrupsiyaga oid xavf-xatarlar xaritasi",
+        "Korrupsiyaga qarshi kurashish davlat dasturi",
+        "Korrupsiyani idrok etish xalqaro indeksi"
+      ]
+    },
+    {
+      "id": "orq-419-17",
+      "savol": "Agentlik davlat xaridlari sohasida davlat buyurtmachisi uchun qaysi korrupsiyaga qarshi standartni qoʻllash talabini belgilaydi?",
+      "togri_javob": "ISO 37001",
+      "xato_javoblar": [
+        "ISO 9001",
+        "ISO 27001",
+        "ISO 14001"
+      ]
+    },
+    {
+      "id": "orq-419-18",
+      "savol": "Agentlik fuqarolik jamiyati institutlari bilan birgalikda qanday indeksni tuzishni tashkil etadi?",
+      "togri_javob": "Korrupsiyani idrok etish milliy indeksini",
+      "xato_javoblar": [
+        "Davlat xizmati samaradorligi indeksini",
+        "Ochiq maʼlumotlar indeksini",
+        "Biznes yuritish qulayligi indeksini"
+      ]
+    },
+    {
+      "id": "orq-419-19",
+      "savol": "Hududiy kengashlarning tarkibi qanday tasdiqlanadi?",
+      "togri_javob": "Milliy kengash qarori bilan",
+      "xato_javoblar": [
+        "Viloyat hokimining qarori bilan",
+        "Prezident farmoni bilan",
+        "Vazirlar Mahkamasi qarori bilan"
+      ]
+    },
+    {
+      "id": "orq-419-20",
+      "savol": "Viloyatlardagi hududiy kengashlarning raislari kim hisoblanadi?",
+      "togri_javob": "Xalq deputatlari viloyat Kengashlarining raislari",
+      "xato_javoblar": [
+        "Viloyat hokimlari",
+        "Viloyat prokurorlari",
+        "Agentlikning hududiy boshqarmalari boshliqlari"
+      ]
+    },
+    {
+      "id": "orq-419-21",
+      "savol": "Davlat organlari va tashkilotlarining komplayens va korrupsiyaga qarshi ichki nazorat tuzilmalari faoliyatini kim muvofiqlashtiradi?",
+      "togri_javob": "Prezident Administratsiyasining Komplayens xizmati",
+      "xato_javoblar": [
+        "Bosh prokuratura",
+        "Adliya vazirligi",
+        "Milliy kengash"
+      ]
+    },
+    {
+      "id": "orq-419-22",
+      "savol": "Komplayens va korrupsiyaga qarshi ichki nazorat tuzilmalari xodimlariga nisbatan jinoyat ishi kim tomonidan qoʻzgʻatilishi mumkin?",
+      "togri_javob": "Faqat Oʻzbekiston Respublikasi Bosh prokurori tomonidan",
+      "xato_javoblar": [
+        "Har qanday tergov organi tomonidan",
+        "Davlat xavfsizlik xizmati raisi tomonidan",
+        "Korrupsiyaga qarshi kurashish agentligi direktori tomonidan"
+      ]
+    },
+    {
+      "id": "orq-419-23",
+      "savol": "Komplayens tuzilmasining sobiq xodimini guvoh yoki gumon qilinuvchi sifatida soʻroq qilish uchun Bosh prokurorni xabardor etish talabi xizmatdan boʻshatilganidan keyin qancha muddat amal qiladi?",
+      "togri_javob": "Ikki yil ichida",
+      "xato_javoblar": [
+        "Bir yil ichida",
+        "Uch yil ichida",
+        "Olti oy ichida"
+      ]
+    },
+    {
+      "id": "orq-419-24",
+      "savol": "Korrupsiyaga oid xavf-xatarlarni aniqlash va baholash uslubiyoti kim tomonidan tasdiqlanadi?",
+      "togri_javob": "Korrupsiyaga qarshi kurashish agentligi va Adliya vazirligi tomonidan",
+      "xato_javoblar": [
+        "Vazirlar Mahkamasi tomonidan",
+        "Bosh prokuratura tomonidan",
+        "Har bir davlat organining oʻzi tomonidan"
+      ]
+    },
+    {
+      "id": "orq-419-25",
+      "savol": "Korrupsiyaga oid xavf-xatarlar xaritasini kim yuritadi?",
+      "togri_javob": "Korrupsiyaga qarshi kurashish agentligi",
+      "xato_javoblar": [
+        "Ichki ishlar vazirligi",
+        "Adliya vazirligi",
+        "Hududiy kengashlar"
+      ]
+    },
+    {
+      "id": "orq-419-26",
+      "savol": "Manfaatlar toʻqnashuvi yuzaga kelgan taqdirda davlat organi xodimi kimni darhol xabardor qilishi kerak?",
+      "togri_javob": "Oʻzining bevosita rahbarini",
+      "xato_javoblar": [
+        "Korrupsiyaga qarshi kurashish agentligini",
+        "Prokuratura organlarini",
+        "Odob-axloq komissiyasini"
+      ]
+    },
+    {
+      "id": "orq-419-27",
+      "savol": "Davlat organi xodimini korrupsiyaga oid huquqbuzarlik sodir etishga koʻndirish maqsadida unga murojaat qilinganda u kimni xabardor etishi shart?",
+      "togri_javob": "Oʻz rahbarini yoxud huquqni muhofaza qiluvchi organlarni",
+      "xato_javoblar": [
+        "Faqat Korrupsiyaga qarshi kurashish agentligini",
+        "Faqat kadrlar boʻlimini",
+        "Ommaviy axborot vositalarini"
+      ]
+    },
+    {
+      "id": "orq-419-28",
+      "savol": "Korrupsiyaga oid jinoyatlarni sodir etishda aybdor deb topilgan shaxslarning elektron reyestriga maʼlumotlar kim tomonidan va qancha muddatda kiritiladi?",
+      "togri_javob": "Ichki ishlar vazirligi tomonidan, ayblov hukmi qonuniy kuchga kirgan paytdan eʼtiboran uch ish kuni ichida",
+      "xato_javoblar": [
+        "Bosh prokuratura tomonidan, hukm chiqarilgan kundan eʼtiboran besh ish kuni ichida",
+        "Agentlik tomonidan, hukm qonuniy kuchga kirgan kundan eʼtiboran bir oy ichida",
+        "Sud tomonidan, hukm chiqarilgan kuni"
+      ]
+    },
+    {
+      "id": "orq-419-29",
+      "savol": "Elektron reyestrdagi maʼlumotlar qancha muddat saqlanadi?",
+      "togri_javob": "Jinoyat kodeksida belgilangan sudlanganlik muddati davomida",
+      "xato_javoblar": [
+        "Besh yil davomida",
+        "Oʻn yil davomida",
+        "Muddatsiz"
+      ]
+    },
+    {
+      "id": "orq-419-30",
+      "savol": "Elektron reyestrga kiritilgan shaxsga nisbatan qaysi cheklov belgilanmagan?",
+      "togri_javob": "Chet elga chiqish",
+      "xato_javoblar": [
+        "Davlat xizmatiga kirish",
+        "Davlat mukofotlari bilan taqdirlanish",
+        "Davlat ulushi 50 foizdan yuqori boʻlgan tashkilotlarda rahbarlik lavozimlarida faoliyat yuritish"
+      ]
+    },
+    {
+      "id": "orq-419-31",
+      "savol": "Elektron reyestr kim tomonidan yuritiladi?",
+      "togri_javob": "Korrupsiyaga qarshi kurashish agentligi tomonidan Ichki ishlar vazirligi bilan hamkorlikda",
+      "xato_javoblar": [
+        "Ichki ishlar vazirligi tomonidan mustaqil",
+        "Bosh prokuratura tomonidan Oliy sud bilan hamkorlikda",
+        "Adliya vazirligi tomonidan"
+      ]
+    },
+    {
+      "id": "orq-419-32",
+      "savol": "Oʻzi ishlayotgan davlat organida korrupsiyaga oid jinoyat toʻgʻrisida asosli xabar bergan shaxsga nisbatan Agentlikni oldindan xabardor etmasdan qancha muddat davomida intizomiy jazo qoʻllash mumkin emas?",
+      "togri_javob": "Ikki yil davomida",
+      "xato_javoblar": [
+        "Bir yil davomida",
+        "Uch yil davomida",
+        "Olti oy davomida"
+      ]
+    },
+    {
+      "id": "orq-419-33",
+      "savol": "Korrupsiyaga oid huquqbuzarliklar toʻgʻrisida xabar qiluvchi shaxslarni ragʻbatlantirish tartibini kim belgilaydi?",
+      "togri_javob": "Vazirlar Mahkamasi",
+      "xato_javoblar": [
+        "Korrupsiyaga qarshi kurashish agentligi",
+        "Bosh prokuratura",
+        "Milliy kengash"
+      ]
+    },
+    {
+      "id": "orq-419-34",
+      "savol": "Korrupsiyaga oid huquqbuzarlik toʻgʻrisida xabar qiluvchi shaxs haqidagi maʼlumotlar qanday maqomga ega?",
+      "togri_javob": "Xizmat sirini tashkil etadi",
+      "xato_javoblar": [
+        "Davlat sirini tashkil etadi",
+        "Ochiq maʼlumot hisoblanadi",
+        "Tijorat sirini tashkil etadi"
+      ]
+    },
+    {
+      "id": "orq-419-35",
+      "savol": "Korrupsiyaga oid huquqbuzarlik natijasida tuzilgan bitimlarni haqiqiy emas deb topish kim tomonidan amalga oshiriladi?",
+      "togri_javob": "Sud tomonidan, vakolatli davlat organining yoki manfaatdor shaxsning arizasiga asosan",
+      "xato_javoblar": [
+        "Korrupsiyaga qarshi kurashish agentligi tomonidan",
+        "Prokuror tomonidan bir tomonlama",
+        "Bitim taraflaridan birining qarori bilan"
+      ]
+    },
+    {
+      "id": "orq-419-36",
+      "savol": "Qonun qachondan eʼtiboran kuchga kirgan?",
+      "togri_javob": "Rasmiy eʼlon qilingan kundan eʼtiboran",
+      "xato_javoblar": [
+        "Rasmiy eʼlon qilinganidan keyin uch oy oʻtgach",
+        "2017-yil 1-yanvardan",
+        "Rasmiy eʼlon qilinganidan keyin bir oy oʻtgach"
+      ]
+    },
+    {
+      "id": "orq-419-37",
+      "savol": "Qonunga koʻra korrupsiyaga qarshi kurashish boʻyicha faoliyatni bevosita amalga oshiruvchi davlat organlari qatoriga qaysi organ kiritilgan?",
+      "togri_javob": "Bosh prokuratura huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti",
+      "xato_javoblar": [
+        "Hisob palatasi",
+        "Markaziy bank",
+        "Davlat soliq qoʻmitasi"
+      ]
+    },
+    {
+      "id": "orq-419-38",
+      "savol": "Korrupsiyaga oid huquqbuzarliklar toʻgʻrisidagi statistika maʼlumotlarining hisobi yuritilishini va tahlil qilinishini qaysi organ taʼminlaydi?",
+      "togri_javob": "Ichki ishlar vazirligi",
+      "xato_javoblar": [
+        "Adliya vazirligi",
+        "Davlat xavfsizlik xizmati",
+        "Statistika agentligi"
+      ]
+    }
+  ]
+}

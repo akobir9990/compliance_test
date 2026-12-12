@@ -1,0 +1,357 @@
+{
+  "id": "av-3952",
+  "nomi": "Davlat organlari va tashkilotlari faoliyatida korrupsiyaga oid xavf-xatarlarni aniqlash va baholash uslubiyoti (Korrupsiyaga qarshi kurashish agentligi va Adliya vazirligining qarori, AV tomonidan 2026-yil 10-oktabrda 3952-son bilan roʻyxatga olingan)",
+  "savollar_soni": 35,
+  "savollar": [
+    {
+      "id": "av-3952-1",
+      "savol": "Korrupsiyaga oid xavf-xatarlarni aniqlash va baholash uslubiyoti qaysi organlarning qarori bilan tasdiqlangan?",
+      "togri_javob": "Korrupsiyaga qarshi kurashish agentligi va Adliya vazirligi",
+      "xato_javoblar": [
+        "Vazirlar Mahkamasi",
+        "Bosh prokuratura va Adliya vazirligi",
+        "Korrupsiyaga qarshi kurashish agentligining oʻzi"
+      ]
+    },
+    {
+      "id": "av-3952-2",
+      "savol": "Uslubiyot Adliya vazirligi tomonidan qachon va qaysi raqam bilan roʻyxatdan oʻtkazilgan?",
+      "togri_javob": "2026-yil 10-oktabrda, 3952-son",
+      "xato_javoblar": [
+        "2026-yil 29-sentabrda, 3952-son",
+        "2022-yil 31-avgustda, 3383-son",
+        "2026-yil 10-oktabrda, 3925-son"
+      ]
+    },
+    {
+      "id": "av-3952-3",
+      "savol": "Uslubiyotni tasdiqlagan qaror qaysi raqamlar bilan qabul qilingan?",
+      "togri_javob": "Agentlikning 104-son va Adliya vazirligining 2-son qarori",
+      "xato_javoblar": [
+        "Agentlikning 54-son va Adliya vazirligining 5-son qarori",
+        "Agentlikning 2-son va Adliya vazirligining 104-son qarori",
+        "Agentlikning 7-son va Adliya vazirligining 3-son qarori"
+      ]
+    },
+    {
+      "id": "av-3952-4",
+      "savol": "Uslubiyot qaysi Prezident qaroriga muvofiq qabul qilingan?",
+      "togri_javob": "2022-yil 11-maydagi PQ-240-son qaroriga",
+      "xato_javoblar": [
+        "2025-yil 6-dekabrdagi PF-243-son farmoniga",
+        "2020-yil 29-iyundagi PF-6013-son farmoniga",
+        "2022-yil 14-oktabrdagi 595-son qaroriga"
+      ]
+    },
+    {
+      "id": "av-3952-5",
+      "savol": "Uslubiyot qaysi xoʻjalik jamiyatlariga nisbatan tatbiq etiladi?",
+      "togri_javob": "Ustav fondida davlat ulushi 50 foiz va undan ortiq boʻlgan",
+      "xato_javoblar": [
+        "Davlat ulushi 25 foizdan ortiq boʻlgan",
+        "Barcha xususiy korxonalarga",
+        "Faqat davlat unitar korxonalariga"
+      ]
+    },
+    {
+      "id": "av-3952-6",
+      "savol": "Uslubiyot quyidagi organlardan qaysi biriga nisbatan TATBIQ ETILMAYDI?",
+      "togri_javob": "Prokuratura organlariga",
+      "xato_javoblar": [
+        "Vazirliklarga",
+        "Viloyat hokimliklariga",
+        "Davlat ulushi 50 foizdan ortiq aksiyadorlik jamiyatlariga"
+      ]
+    },
+    {
+      "id": "av-3952-7",
+      "savol": "Uslubiyotga koʻra “qoldiq xavf” deganda nima tushuniladi?",
+      "togri_javob": "Aniqlangan xavf-xatarni bartaraf etish chorasidan keyin saqlanib qoladigan xavf-xatar",
+      "xato_javoblar": [
+        "Nazorat choralari hisobga olinmagan holda aniqlanadigan xavf",
+        "Oʻtgan yildan qolgan bajarilmagan chora-tadbirlar",
+        "Past darajali xavflar yigʻindisi"
+      ]
+    },
+    {
+      "id": "av-3952-8",
+      "savol": "Uslubiyotga koʻra “umumiy xavf” qanday aniqlanadi?",
+      "togri_javob": "Mavjud nazorat choralarining taʼsiri hisobga olinmagan yoki qisman hisobga olingan holda",
+      "xato_javoblar": [
+        "Barcha boʻlinmalar xavflarini qoʻshish orqali",
+        "Choralar koʻrilgandan keyin",
+        "Faqat statistik maʼlumotlar asosida"
+      ]
+    },
+    {
+      "id": "av-3952-9",
+      "savol": "Uslubiyotga koʻra “ishchi guruh” qachon tuziladi?",
+      "togri_javob": "Komplayens va korrupsiyaga qarshi ichki nazorat tuzilmasi mavjud boʻlmagan davlat organida",
+      "xato_javoblar": [
+        "Har bir davlat organida majburiy tarzda",
+        "Faqat yuqori xavf aniqlanganda",
+        "Agentlik koʻrsatmasi bilan"
+      ]
+    },
+    {
+      "id": "av-3952-10",
+      "savol": "Chora-tadbirlar dasturi va xavf-xatar yuqori boʻlgan lavozimlar roʻyxati qayerda avtomatik shakllantiriladi?",
+      "togri_javob": "“E-Anticor.uz” elektron platformasida",
+      "xato_javoblar": [
+        "“samaradorlik.gov.uz” platformasida",
+        "“hrm.gov.uz” platformasida",
+        "Lex.uz milliy bazasida"
+      ]
+    },
+    {
+      "id": "av-3952-11",
+      "savol": "Korrupsiyaga oid xavf-xatarlarni baholash prinsiplari qatoriga qaysi biri KIRMAYDI?",
+      "togri_javob": "Maxfiylik",
+      "xato_javoblar": [
+        "Qonuniylik",
+        "Jarayonlarga yoʻnaltirilganlik",
+        "Shaffoflik va hisobdorlik"
+      ]
+    },
+    {
+      "id": "av-3952-12",
+      "savol": "Ishchi guruh tarkibi kim tomonidan tasdiqlanadi?",
+      "togri_javob": "Davlat organi yoki tashkilotining birinchi rahbari tomonidan",
+      "xato_javoblar": [
+        "Korrupsiyaga qarshi kurashish agentligi tomonidan",
+        "Adliya vazirligi tomonidan",
+        "Mehnat jamoasi tomonidan"
+      ]
+    },
+    {
+      "id": "av-3952-13",
+      "savol": "Baholash natijalarining toʻliqligi va ishonchliligi uchun kim shaxsan javobgar?",
+      "togri_javob": "Davlat organi yoki tashkilotining birinchi rahbari",
+      "xato_javoblar": [
+        "Maxsus boʻlinma rahbari",
+        "Ishchi guruh kotibi",
+        "Agentlik direktori"
+      ]
+    },
+    {
+      "id": "av-3952-14",
+      "savol": "Korrupsiyaga oid xavf-xatarlarni baholash har yili qachongacha amalga oshiriladi?",
+      "togri_javob": "1-fevralga qadar",
+      "xato_javoblar": [
+        "1-martga qadar",
+        "15-yanvarga qadar",
+        "1-aprelga qadar"
+      ]
+    },
+    {
+      "id": "av-3952-15",
+      "savol": "Xavf-xatarlar xaritasi va chora-tadbirlar dasturi Agentlik bilan kelishilgan holda har yili qachongacha tasdiqlanadi?",
+      "togri_javob": "1-martga qadar",
+      "xato_javoblar": [
+        "1-fevralga qadar",
+        "15-fevralga qadar",
+        "1-aprelga qadar"
+      ]
+    },
+    {
+      "id": "av-3952-16",
+      "savol": "Agentlik xavf-xatarlar xaritasi va chora-tadbirlar dasturini kelib tushgan kundan eʼtiboran qancha muddatda koʻrib chiqadi?",
+      "togri_javob": "Oʻn ish kuni ichida",
+      "xato_javoblar": [
+        "Besh ish kuni ichida",
+        "Uch ish kuni ichida",
+        "Bir oy ichida"
+      ]
+    },
+    {
+      "id": "av-3952-17",
+      "savol": "Korrupsiyaga moyil boʻlgan munosabatlar elektron reyestrini kim yuritadi?",
+      "togri_javob": "Korrupsiyaga qarshi kurashish agentligi",
+      "xato_javoblar": [
+        "Adliya vazirligi",
+        "Har bir davlat organining maxsus boʻlinmasi",
+        "Ichki ishlar vazirligi"
+      ]
+    },
+    {
+      "id": "av-3952-18",
+      "savol": "Qaysi holatda korrupsiyaga oid xavf-xatarlarni baholash navbatdan tashqari oʻtkaziladi?",
+      "togri_javob": "Yangi elektron axborot tizimi yoki davlat xizmati joriy etilganda",
+      "xato_javoblar": [
+        "Davlat organi rahbari taʼtilga chiqqanda",
+        "Moliya yili tugaganda",
+        "Xodimlar soni 10 foizga oshganda"
+      ]
+    },
+    {
+      "id": "av-3952-19",
+      "savol": "Navbatdan tashqari baholash qaysi organlarning koʻrsatmasi asosida ham oʻtkazilishi mumkin?",
+      "togri_javob": "Prezident Administratsiyasining Komplayens xizmati yoki Agentlik",
+      "xato_javoblar": [
+        "Hisob palatasi yoki Markaziy bank",
+        "Oliy Majlis qoʻmitalari",
+        "Mahalliy kengashlar"
+      ]
+    },
+    {
+      "id": "av-3952-20",
+      "savol": "Korrupsiyaga oid xavf-xatarlar qanday kesimda baholanadi?",
+      "togri_javob": "Davlat organi funksiyalarini amalga oshirish bilan bogʻliq jarayonlar kesimida",
+      "xato_javoblar": [
+        "Xodimlar kesimida",
+        "Moliyaviy yillar kesimida",
+        "Hududlar kesimida"
+      ]
+    },
+    {
+      "id": "av-3952-21",
+      "savol": "Quyidagilardan qaysi biri baholash obyektlari qatoriga kiradi?",
+      "togri_javob": "Xodimlarni tanlash, ishga qabul qilish va lavozimga tayinlash",
+      "xato_javoblar": [
+        "Xodimlarning shaxsiy hayoti",
+        "Xodimlarning dam olish kunlari",
+        "Xodimlarning siyosiy qarashlari"
+      ]
+    },
+    {
+      "id": "av-3952-22",
+      "savol": "Quyidagilardan qaysi biri ichki axborot manbai hisoblanadi?",
+      "togri_javob": "Odob-axloq komissiyasi faoliyatiga oid materiallar",
+      "xato_javoblar": [
+        "Ommaviy axborot vositalaridagi maʼlumotlar",
+        "Mustaqil audit natijalari",
+        "Ochiq maʼlumotlar portallaridagi maʼlumotlar"
+      ]
+    },
+    {
+      "id": "av-3952-23",
+      "savol": "Quyidagilardan qaysi biri tashqi axborot manbai hisoblanadi?",
+      "togri_javob": "Jamoatchilik muhokamalari natijalari",
+      "xato_javoblar": [
+        "Ichki audit natijalari",
+        "Xodimlar oʻrtasidagi soʻrovnomalar",
+        "Manfaatlar toʻqnashuviga oid maʼlumotlar"
+      ]
+    },
+    {
+      "id": "av-3952-24",
+      "savol": "Xavf belgilari qaysi toifalarga ajratiladi?",
+      "togri_javob": "Oddiy, muhim va ogʻir",
+      "xato_javoblar": [
+        "Past, oʻrta va yuqori",
+        "Ichki va tashqi",
+        "Doimiy va vaqtinchalik"
+      ]
+    },
+    {
+      "id": "av-3952-25",
+      "savol": "Quyidagilardan qaysi biri “muhim xavf belgisi”ga kiradi?",
+      "togri_javob": "Ariza qabul qilish, qaror qabul qilish va ijrosini nazorat qilish funksiyalarining bir shaxsda jamlanganligi",
+      "xato_javoblar": [
+        "Jarayon bosqichlari ketma-ketligining aniq belgilanmaganligi",
+        "Bir martalik tasdiqlanmagan shikoyat mavjudligi",
+        "Korrupsiya fakti sud hujjati bilan tasdiqlanganligi"
+      ]
+    },
+    {
+      "id": "av-3952-26",
+      "savol": "Quyidagilardan qaysi biri “ogʻir xavf belgisi”ga kiradi?",
+      "togri_javob": "Baholanayotgan jarayonda korrupsiyaga oid huquqbuzarlik fakti sud hujjati bilan tasdiqlanganligi",
+      "xato_javoblar": [
+        "Qaror qabul qilish muddatining aniq belgilanmaganligi",
+        "Jarayonning yetarli raqamlashtirilmaganligi",
+        "Diskretsion vakolatlarning kengligi"
+      ]
+    },
+    {
+      "id": "av-3952-27",
+      "savol": "Quyidagilardan qaysi biri “oddiy xavf belgisi”ga kiradi?",
+      "togri_javob": "Bir martalik, tasdiqlanmagan yoki tizimli boʻlmagan murojaat yoki shikoyat mavjudligi",
+      "xato_javoblar": [
+        "Nazorat tartib-taomillarining muntazam chetlab oʻtilishi",
+        "Takroran kelib tushgan asoslangan korrupsiyaga oid shikoyatlar",
+        "Manfaatlar toʻqnashuvini bartaraf etish choralarining oʻz vaqtida koʻrilmaganligi"
+      ]
+    },
+    {
+      "id": "av-3952-28",
+      "savol": "Korrupsiyaga oid xavf-xatar darajasi qachon “past” deb belgilanadi?",
+      "togri_javob": "Faqat oddiy xavf belgilari mavjud boʻlganda",
+      "xato_javoblar": [
+        "Bitta muhim xavf belgisi mavjud boʻlganda",
+        "Xavf belgilari umuman boʻlmaganda",
+        "Bitta ogʻir xavf belgisi mavjud boʻlganda"
+      ]
+    },
+    {
+      "id": "av-3952-29",
+      "savol": "Korrupsiyaga oid xavf-xatar darajasi qachon “oʻrta” deb belgilanadi?",
+      "togri_javob": "Bitta muhim xavf belgisi mavjud boʻlib, ogʻir xavf belgisi mavjud boʻlmaganda",
+      "xato_javoblar": [
+        "Ikki va undan ortiq muhim xavf belgisi mavjud boʻlganda",
+        "Faqat oddiy xavf belgilari mavjud boʻlganda",
+        "Bitta ogʻir xavf belgisi mavjud boʻlganda"
+      ]
+    },
+    {
+      "id": "av-3952-30",
+      "savol": "Korrupsiyaga oid xavf-xatar darajasi qachon “yuqori” deb belgilanadi?",
+      "togri_javob": "Kamida bitta ogʻir xavf belgisi yoki ikki va undan ortiq muhim xavf belgisi mavjud boʻlganda",
+      "xato_javoblar": [
+        "Uch va undan ortiq oddiy xavf belgisi mavjud boʻlganda",
+        "Bitta muhim xavf belgisi mavjud boʻlganda",
+        "Faqat sud hukmi mavjud boʻlganda"
+      ]
+    },
+    {
+      "id": "av-3952-31",
+      "savol": "Yuqori xavf-xatar darajasi aniqlansa, qanday chora koʻriladi?",
+      "togri_javob": "Jarayonning yangi tartibi ishlab chiqiladi yoki jarayon raqamlashtiriladi yoxud nazorat mexanizmlari tubdan qayta koʻrib chiqiladi",
+      "xato_javoblar": [
+        "Masʼul xodim darhol ishdan boʻshatiladi",
+        "Jarayon butunlay bekor qilinadi",
+        "Faqat ogohlantirish beriladi"
+      ]
+    },
+    {
+      "id": "av-3952-32",
+      "savol": "Baholash bosqichlari qatoriga qaysi biri KIRMAYDI?",
+      "togri_javob": "Aybdor xodimlarni jinoiy javobgarlikka tortish",
+      "xato_javoblar": [
+        "Jarayonlarni aniqlash",
+        "Amaldagi nazorat choralarini tahlil qilish",
+        "Umumiy va qoldiq xavf darajasini aniqlash"
+      ]
+    },
+    {
+      "id": "av-3952-33",
+      "savol": "Agentlik chora-tadbirlar dasturi ijrosini qanday davriylikda monitoring qiladi?",
+      "togri_javob": "Har yarim yilda kamida bir marta",
+      "xato_javoblar": [
+        "Har chorakda kamida bir marta",
+        "Har oyda",
+        "Yiliga bir marta"
+      ]
+    },
+    {
+      "id": "av-3952-34",
+      "savol": "Monitoring hisoboti kim tomonidan tayyorlanadi va kimga kelishish uchun kiritiladi?",
+      "togri_javob": "Agentlik tomonidan tayyorlanib, davlat organining birinchi rahbariga kiritiladi",
+      "xato_javoblar": [
+        "Maxsus boʻlinma tomonidan tayyorlanib, Agentlikka kiritiladi",
+        "Adliya vazirligi tomonidan tayyorlanib, Vazirlar Mahkamasiga kiritiladi",
+        "Ishchi guruh tomonidan tayyorlanib, Prezident Administratsiyasiga kiritiladi"
+      ]
+    },
+    {
+      "id": "av-3952-35",
+      "savol": "Ushbu qaror bilan qaysi hujjat oʻz kuchini yoʻqotgan?",
+      "togri_javob": "Agentlik va Adliya vazirligining 2022-yil 31-avgustdagi qarori (roʻyxat raqami 3383) bilan tasdiqlangan oldingi uslubiyot",
+      "xato_javoblar": [
+        "Vazirlar Mahkamasining 595-son qarori",
+        "“Korrupsiyaga qarshi kurashish toʻgʻrisida”gi Qonun",
+        "Sovgʻalar toʻgʻrisidagi 3425-son Nizom"
+      ]
+    }
+  ]
+}
