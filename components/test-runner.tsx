@@ -1,34 +1,20 @@
 "use client";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { GENERAL, type ReviewItem, type StartedTest, type TestQuestion } from "@/lib/types";
+import { pickQuestions, shuffle } from "@/lib/pick";
+import { GENERAL, type Limits, type Question } from "@/lib/types";
 
-type Session = StartedTest & { answers: Record<string, number>; current: number; deadline: number | null };
-type Props = { id: string; title: string; details?: string | null; count: number; minutes: number | null };
+type Asked = Question & { options: string[] };
+type Session = { questions: Asked[]; answers: Record<string, string>; current: number; deadline: number | null };
+type Props = { id: string; title: string; details?: string | null; limits: Limits; questions: Question[] };
 
-async function post<T>(url: string, body: unknown): Promise<T> {
-  let response: Response;
-  try {
-    response = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
-  } catch {
-    throw new Error("Internet aloqasi yoʻq. Qayta urinib koʻring.");
-  }
-  const data = await response.json().catch(() => null);
-  if (!response.ok || !data) throw new Error(data?.error ?? "Serverda xatolik. Qayta urinib koʻring.");
-  return data;
-}
-
-export function TestRunner({ id, title, details, count, minutes }: Props) {
-  const key = `test:${id}`;
+export function TestRunner({ id, title, details, limits, questions }: Props) {
+  const key = `sessiya:${id}`;
+  const { count, minutes } = limits;
+  const general = id === GENERAL;
   const [ready, setReady] = useState(false);
   const [session, setSession] = useState<Session | null>(null);
-  const [review, setReview] = useState<ReviewItem[] | null>(null);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
+  const [finished, setFinished] = useState(false);
 
   // Sahifa yangilansa, test davom etadi.
   useEffect(() => {
@@ -42,48 +28,31 @@ export function TestRunner({ id, title, details, count, minutes }: Props) {
   useEffect(() => {
     if (!ready) return;
     try {
-      if (session && !review) sessionStorage.setItem(key, JSON.stringify(session));
+      if (session && !finished) sessionStorage.setItem(key, JSON.stringify(session));
       else sessionStorage.removeItem(key);
     } catch {}
-  }, [key, ready, session, review]);
+  }, [key, ready, session, finished]);
 
-  async function start() {
-    setBusy(true);
-    setError("");
-    try {
-      const test = await post<StartedTest>("/api/start", { id });
-      setReview(null);
-      setSession({
-        ...test,
-        answers: {},
-        current: 0,
-        deadline: test.minutes ? Date.now() + test.minutes * 60_000 : null,
-      });
-      window.scrollTo(0, 0);
-    } catch (e) {
-      setError((e as Error).message);
-    }
-    setBusy(false);
+  function start() {
+    setFinished(false);
+    setSession({
+      questions: pickQuestions(questions, count).map((q) => ({ ...q, options: shuffle([q.answer, ...q.wrong]) })),
+      answers: {},
+      current: 0,
+      deadline: minutes ? Date.now() + minutes * 60_000 : null,
+    });
+    window.scrollTo(0, 0);
   }
 
-  const attemptId = session?.attemptId;
-  const finish = useCallback(async () => {
-    setBusy(true);
-    setError("");
-    try {
-      setReview((await post<{ review: ReviewItem[] }>("/api/finish", { attemptId })).review);
-      window.scrollTo(0, 0);
-    } catch (e) {
-      setError((e as Error).message);
-    }
-    setBusy(false);
-  }, [attemptId]);
+  const finish = useCallback(() => {
+    setFinished(true);
+    window.scrollTo(0, 0);
+  }, []);
 
   if (!ready) return <h1>{title}</h1>;
-  if (session && review)
-    return <Result title={title} general={id === GENERAL} session={session} review={review} onRestart={start} busy={busy} error={error} />;
+  if (session && finished) return <Result title={title} general={general} session={session} onRestart={start} />;
   if (session)
-    return <Running title={title} session={session} setSession={setSession} onFinish={finish} busy={busy} error={error} />;
+    return <Running title={title} general={general} session={session} setSession={setSession} onFinish={finish} />;
 
   return (
     <>
@@ -91,15 +60,14 @@ export function TestRunner({ id, title, details, count, minutes }: Props) {
       <h1>{title}</h1>
       {details && <p className="muted subtitle">{details}</p>}
       <dl className="facts">
-        <div><dt>Savollar</dt><dd>{count} ta</dd></div>
+        <div><dt>Savollar</dt><dd>{Math.min(count, questions.length)} ta</dd></div>
         {minutes && <div><dt>Vaqt</dt><dd>{minutes} daqiqa</dd></div>}
       </dl>
       <p className="muted">
         Toʻgʻri javoblar test yakunlangach koʻrsatiladi.
         {minutes ? " Vaqt tugasa, test oʻzi yakunlanadi." : ""}
       </p>
-      {error && <p className="error" role="alert">{error}</p>}
-      <button onClick={start} disabled={busy}>{busy ? "Yuklanmoqda..." : "Testni boshlash"}</button>
+      <button onClick={start}>Testni boshlash</button>
     </>
   );
 }
@@ -128,19 +96,17 @@ function Timer({ deadline, onEnd }: { deadline: number; onEnd: () => void }) {
   );
 }
 
-function Running({ title, session, setSession, onFinish, busy, error }: {
+function Running({ title, general, session, setSession, onFinish }: {
   title: string;
+  general: boolean;
   session: Session;
   setSession: (s: Session) => void;
   onFinish: () => void;
-  busy: boolean;
-  error: string;
 }) {
   const [confirming, setConfirming] = useState(false);
   const { questions, answers, current, deadline } = session;
   const question = questions[current];
   const missing = questions.filter((q) => answers[q.id] === undefined).length;
-  const expired = deadline !== null && Date.now() >= deadline;
   const go = (n: number) => {
     setConfirming(false);
     setSession({ ...session, current: n });
@@ -152,24 +118,24 @@ function Running({ title, session, setSession, onFinish, busy, error }: {
         <span className="bar-title">{title}</span>
         {deadline && <Timer deadline={deadline} onEnd={onFinish} />}
       </div>
-      <fieldset className="question" disabled={busy || expired} key={question.id}>
+      <fieldset className="question" key={question.id}>
         <legend>
           <span className="muted">{current + 1}-savol, jami {questions.length} ta</span>
-          {question.document && <span className="muted question-doc">{question.document}</span>}
+          {general && <span className="muted question-doc">{question.document}</span>}
           <span className="question-text">{question.text}</span>
         </legend>
         {question.options.map((o) => (
-          <label key={o.i} className="option">
+          <label key={o} className="option">
             <input
               type="radio"
               name={question.id}
-              checked={answers[question.id] === o.i}
+              checked={answers[question.id] === o}
               onChange={() => {
                 setConfirming(false);
-                setSession({ ...session, answers: { ...answers, [question.id]: o.i } });
+                setSession({ ...session, answers: { ...answers, [question.id]: o } });
               }}
             />
-            <span>{o.text}</span>
+            <span>{o}</span>
           </label>
         ))}
       </fieldset>
@@ -190,11 +156,10 @@ function Running({ title, session, setSession, onFinish, busy, error }: {
           </button>
         ))}
       </nav>
-      {error && <p className="error" role="alert">{error}</p>}
       {confirming && <p role="alert">{missing} ta savolga javob berilmagan. Baribir yakunlaysizmi?</p>}
       <div className="row">
-        <button disabled={busy} onClick={() => (missing && !confirming && !expired ? setConfirming(true) : onFinish())}>
-          {busy ? "Tekshirilmoqda..." : confirming ? "Ha, yakunlash" : "Testni yakunlash"}
+        <button onClick={() => (missing && !confirming ? setConfirming(true) : onFinish())}>
+          {confirming ? "Ha, yakunlash" : "Testni yakunlash"}
         </button>
         {confirming && <button className="secondary" onClick={() => setConfirming(false)}>Davom etish</button>}
       </div>
@@ -202,65 +167,60 @@ function Running({ title, session, setSession, onFinish, busy, error }: {
   );
 }
 
-function Answer({ number, question, item, chosen, general }: {
+function Answer({ number, question, chosen, general }: {
   number: number;
-  question: TestQuestion;
-  item: ReviewItem;
-  chosen: number | undefined;
+  question: Asked;
+  chosen: string | undefined;
   general: boolean;
 }) {
-  const status = chosen === undefined ? "javob berilmagan" : chosen === item.correct ? "toʻgʻri" : "xato";
+  const status = chosen === undefined ? "javob berilmagan" : chosen === question.answer ? "toʻgʻri" : "xato";
   return (
     <li className="answer">
       <p className="answer-head">
         {number}-savol: <span className={status === "toʻgʻri" ? "ok" : "error"}>{status}</span>
       </p>
-      {general && <p className="muted">{item.document}</p>}
+      {general && <p className="muted">{question.document}</p>}
       <p className="question-text">{question.text}</p>
       <ul>
         {question.options.map((o) => {
-          const right = o.i === item.correct;
-          const wrong = o.i === chosen && !right;
+          const right = o === question.answer;
+          const wrong = o === chosen && !right;
           return (
-            <li key={o.i} className={right ? "right" : wrong ? "wrong" : undefined}>
-              {o.text}
+            <li key={o} className={right ? "right" : wrong ? "wrong" : undefined}>
+              {o}
               {right && <strong> (toʻgʻri javob)</strong>}
               {wrong && <strong> (sizning javobingiz)</strong>}
             </li>
           );
         })}
       </ul>
-      {item.explanation && <p className="muted">{item.explanation}</p>}
+      {question.note && <p className="muted">{question.note}</p>}
     </li>
   );
 }
 
-function Result({ title, general, session, review, onRestart, busy, error }: {
+function Result({ title, general, session, onRestart }: {
   title: string;
   general: boolean;
   session: Session;
-  review: ReviewItem[];
   onRestart: () => void;
-  busy: boolean;
-  error: string;
 }) {
-  const byId = new Map(review.map((r) => [r.id, r]));
-  const items = session.questions.flatMap((question, n) => {
-    const item = byId.get(question.id);
-    return item ? [{ number: n + 1, question, item, chosen: session.answers[question.id], general }] : [];
-  });
-  const right = items.filter((x) => x.chosen === x.item.correct).length;
+  const { questions, answers } = session;
+  const right = questions.filter((q) => answers[q.id] === q.answer).length;
   return (
     <>
       <p className="muted">{title}</p>
-      <h1>{items.length} tadan {right} ta toʻgʻri</h1>
-      <p className="score">{items.length ? Math.round((right / items.length) * 100) : 0}%</p>
-      {error && <p className="error" role="alert">{error}</p>}
+      <h1>{questions.length} tadan {right} ta toʻgʻri</h1>
+      <p className="score">{Math.round((right / questions.length) * 100)}%</p>
       <div className="row">
-        <button onClick={onRestart} disabled={busy}>Qayta ishlash</button>
+        <button onClick={onRestart}>Qayta ishlash</button>
         <Link className="button secondary" href="/">Testlar roʻyxati</Link>
       </div>
-      <ol className="answers">{items.map((x) => <Answer key={x.question.id} {...x} />)}</ol>
+      <ol className="answers">
+        {questions.map((q, n) => (
+          <Answer key={q.id} number={n + 1} question={q} chosen={answers[q.id]} general={general} />
+        ))}
+      </ol>
     </>
   );
 }

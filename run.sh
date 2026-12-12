@@ -42,7 +42,6 @@ start() {
     echo "Paketlar o'rnatilmoqda..."
     npm install || return 1
   fi
-  [ -f .env.local ] || echo "Diqqat: .env.local yo'q, admin panelga kirib bo'lmaydi (README.md ga qarang)."
 
   mkdir -p "$STATE"
   set -m # server o'z jarayonlar guruhida ishlaydi, stop hammasini to'xtata oladi

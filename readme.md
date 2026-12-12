@@ -1,22 +1,31 @@
 # Compliance test
 
-Qonunchilik bo'yicha test platformasi (Next.js, PostgreSQL).
+Qonunchilik bo'yicha test sayti (Next.js). Baza ham, parol ham yo'q: hammasi shu repodagi fayllardan ishlaydi.
 
-## Birinchi marta sozlash
+## Savollarni o'zgartirish
 
-Node.js 20.9 yoki undan yangi versiya kerak.
+Savollar `test_data/` papkasida, har bir hujjat alohida faylda.
 
-```bash
-cp .env.example .env.local
-```
+- **Tuzatish:** kerakli faylni o'zgartiring.
+- **Yangi hujjat:** shu papkaga yangi fayl qo'shing, saytda o'zi paydo bo'ladi.
+- **Olib tashlash:** faylni o'chiring.
 
-`.env.local` faylida to'ldiring:
+`00_barcha_hujjatlar.json` o'qilmaydi, chunki u qolgan fayllarning yig'indisi. O'zgartirishni alohida fayllarda qiling.
 
-- `ADMIN_PASSWORD`: admin panel paroli, kamida 10 belgi
-- `SESSION_SECRET`: kamida 32 belgi, yaratish: `openssl rand -hex 32`
-- `DATABASE_URL`: lokal ishda bo'sh qoldiring, ma'lumotlar `.data` papkasida saqlanadi
+Nomni `Hujjat nomi (sana, raqam)` ko'rinishida yozing: qavs ichi saytda alohida qatorda chiqadi. `id` si `orq-` bilan boshlangan hujjat qonun, qolganlari qonunosti hujjati hisoblanadi. Boshqacha kerak bo'lsa, `"turi": "qonun"` yoki `"turi": "qonunosti"` qo'shing.
 
-`.env.local` git'ga qo'shilmaydi.
+## Sozlamalar
+
+`sozlamalar.json` faylida:
+
+- `rang_rejimi`: `auto`, `light`, `dark` yoki `green`
+- `savol_soni`: testda nechta savol tushishi
+- `daqiqa`: vaqt, masalan `30`. Vaqtsiz bo'lsa `null`
+- `boshqa_hujjatlar`: ro'yxatda ko'rsatilmagan yangi hujjatlar uchun
+
+## Saytni yangilash
+
+GitHub'dagi `main` branch o'zgarsa, Vercel saytni o'zi yangilaydi. Faylda xato bo'lsa, deploy to'xtaydi, saytda oldingi versiya qoladi. Xato qaysi faylda ekani Vercel'dagi build logida yoziladi.
 
 ## Serverni boshqarish
 
@@ -48,24 +57,3 @@ PORT=3001 ./run.sh start
 - **"port boshqa dastur bilan band"**: boshqa port bering yoki portni kim band qilganini ko'ring: `lsof -nP -iTCP:3000 -sTCP:LISTEN`
 - **"Permission denied"**: `chmod +x run.sh`
 - **Server ishga tushmadi**: `./run.sh logs`
-
-## Sahifalar
-
-- Testlar: http://localhost:3000
-- Admin panel: http://localhost:3000/admin (paroli `.env.local` dagi `ADMIN_PASSWORD`)
-
-Savollar admin paneldagi "Hujjatlar va savollar" bo'limida JSON fayl orqali yuklanadi.
-
-Savol fayllari `test_data/` papkasida. Hammasini birdan yuklash uchun `test_data/00_barcha_hujjatlar.json` ni tanlang. Papkadagi faylni o'zgartirish saytga o'zi ta'sir qilmaydi, uni admin panelda qayta yuklash kerak.
-
-Hujjat turi `id` bo'yicha aniqlanadi: `orq-` bilan boshlansa qonun, qolganlari qonunosti hujjati. Boshqacha kerak bo'lsa, hujjatga `"turi": "qonun"` yoki `"turi": "qonunosti"` qo'shing.
-
-## Vercel va Supabase'ga joylash
-
-1. Supabase'da loyiha oching va SQL Editor'da `supabase/schema.sql` ni ishga tushiring.
-2. Supabase'da Connect > Transaction pooler manzilini nusxalang (6543-port).
-3. Vercel'da GitHub repongizni ulang.
-4. Vercel'da `ADMIN_PASSWORD`, `SESSION_SECRET` va `DATABASE_URL` o'zgaruvchilarini kiriting. Parol lokal paroldan boshqacha bo'lsin.
-5. Deploy tugagach, `/admin` ga kirib `test_data/00_barcha_hujjatlar.json` ni yuklang.
-
-`run.sh` faqat lokal ish uchun, Vercel'da kerak emas.

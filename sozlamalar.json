@@ -1,0 +1,14 @@
+{
+  "rang_rejimi": "auto",
+  "umumiy_test": { "savol_soni": 30, "daqiqa": null },
+  "hujjatlar": {
+    "orq-419": { "savol_soni": 20, "daqiqa": null },
+    "orq-788": { "savol_soni": 20, "daqiqa": null },
+    "orq-931": { "savol_soni": 20, "daqiqa": null },
+    "pf-243": { "savol_soni": 20, "daqiqa": null },
+    "vmq-595": { "savol_soni": 20, "daqiqa": null },
+    "av-3425": { "savol_soni": 20, "daqiqa": null },
+    "av-3952": { "savol_soni": 20, "daqiqa": null }
+  },
+  "boshqa_hujjatlar": { "savol_soni": 20, "daqiqa": null }
+}
