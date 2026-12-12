@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { Visit } from "@/components/visit";
 import { getOpenDocs, getSettings } from "@/lib/data";
-import { GENERAL, type Doc } from "@/lib/types";
+import { GENERAL, splitTitle, type Doc } from "@/lib/types";
 
-const meta = (count: number, minutes: number | null) => `${count} ta savol, ${minutes ? `${minutes} daqiqa` : "vaqtsiz"}`;
+const meta = (count: number, minutes: number | null) => `${count} ta savol${minutes ? `, ${minutes} daqiqa` : ""}`;
 
 function Group({ title, docs }: { title: string; docs: Doc[] }) {
   if (!docs.length) return null;
@@ -11,14 +11,20 @@ function Group({ title, docs }: { title: string; docs: Doc[] }) {
     <section>
       <h2>{title}</h2>
       <ul className="docs">
-        {docs.map((d) => (
-          <li key={d.id}>
-            <Link href={`/test/${d.id}`} className="doc">
-              <span className="doc-title">{d.title}</span>
-              <span className="muted">{meta(Math.min(d.question_count, d.total), d.minutes)}</span>
-            </Link>
-          </li>
-        ))}
+        {docs.map((d) => {
+          const { name, details } = splitTitle(d.title);
+          return (
+            <li key={d.id}>
+              <Link href={`/test/${d.id}`} className="doc">
+                <span>
+                  <span className="doc-title">{name}</span>
+                  {details && <span className="doc-details">{details}</span>}
+                </span>
+                <span className="doc-meta">{meta(Math.min(d.question_count, d.total), d.minutes)}</span>
+              </Link>
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

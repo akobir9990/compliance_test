@@ -74,7 +74,10 @@ input[type="checkbox"], input[type="radio"] { width: 1.15rem; height: 1.15rem; m
   background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none;
 }
 .doc:hover { border-color: var(--accent); }
-.doc-title { font-weight: 600; }
+.doc-title { display: block; font-weight: 600; }
+.doc-details { display: block; margin-top: .35rem; color: var(--muted); font-size: .9375rem; }
+.doc-meta { color: var(--muted); font-size: .8125rem; }
+.subtitle { margin-top: -.75rem; }
 
 /* Test */
 .facts { display: flex; gap: 2.5rem; margin: 0 0 1.25rem; }
@@ -103,12 +106,12 @@ input[type="checkbox"], input[type="radio"] { width: 1.15rem; height: 1.15rem; m
 .score { font-size: 3rem; font-weight: 600; line-height: 1; }
 .answers { display: grid; gap: 1.5rem; margin: 1rem 0 2rem; }
 .answer { padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.answer-head { font-weight: 600; margin-bottom: .25rem; }
 .answer .question-text { font-size: 1.0625rem; margin-bottom: .5rem; }
 .answer ul { display: grid; gap: .25rem; margin-bottom: .5rem; }
 .answer ul li { padding: .4rem .7rem; border-radius: 6px; }
 .right { background: var(--good-bg); color: var(--good); }
 .wrong { background: var(--bad-bg); color: var(--bad); }
-summary { cursor: pointer; font-weight: 600; padding: .75rem 0; }
 
 /* Admin */
 .admin-head { display: flex; flex-wrap: wrap; gap: .5rem 1rem; justify-content: space-between; align-items: center; padding: .6rem 1rem; background: var(--surface); border-bottom: 1px solid var(--line); }

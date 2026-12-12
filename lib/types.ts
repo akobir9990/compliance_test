@@ -27,3 +27,10 @@ export type ReviewItem = { id: string; correct: number; explanation: string | nu
 export const GENERAL = "umumiy";
 export const isUuid = (v: unknown): v is string =>
   typeof v === "string" && /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(v);
+
+/** "Hujjat nomi (sana, raqam)" koʻrinishidagi nomni sarlavha va ostidagi izohga ajratadi. */
+export function splitTitle(full: string): { name: string; details: string | null } {
+  const match = /^(.*\S)\s*\(([^()]+)\)$/s.exec(full);
+  if (!match) return { name: full, details: null };
+  return { name: match[1], details: match[2] };
+}

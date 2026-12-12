@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { GENERAL, type ReviewItem, type StartedTest, type TestQuestion } from "@/lib/types";
 
 type Session = StartedTest & { answers: Record<string, number>; current: number; deadline: number | null };
-type Props = { id: string; title: string; count: number; minutes: number | null };
+type Props = { id: string; title: string; details?: string | null; count: number; minutes: number | null };
 
 async function post<T>(url: string, body: unknown): Promise<T> {
   let response: Response;
@@ -22,7 +22,7 @@ async function post<T>(url: string, body: unknown): Promise<T> {
   return data;
 }
 
-export function TestRunner({ id, title, count, minutes }: Props) {
+export function TestRunner({ id, title, details, count, minutes }: Props) {
   const key = `test:${id}`;
   const [ready, setReady] = useState(false);
   const [session, setSession] = useState<Session | null>(null);
@@ -89,9 +89,10 @@ export function TestRunner({ id, title, count, minutes }: Props) {
     <>
       <Link href="/" className="back">Testlar roʻyxati</Link>
       <h1>{title}</h1>
+      {details && <p className="muted subtitle">{details}</p>}
       <dl className="facts">
         <div><dt>Savollar</dt><dd>{count} ta</dd></div>
-        <div><dt>Vaqt</dt><dd>{minutes ? `${minutes} daqiqa` : "cheklanmagan"}</dd></div>
+        {minutes && <div><dt>Vaqt</dt><dd>{minutes} daqiqa</dd></div>}
       </dl>
       <p className="muted">
         Toʻgʻri javoblar test yakunlangach koʻrsatiladi.
@@ -201,14 +202,19 @@ function Running({ title, session, setSession, onFinish, busy, error }: {
   );
 }
 
-function Answer({ question, item, chosen, general }: {
+function Answer({ number, question, item, chosen, general }: {
+  number: number;
   question: TestQuestion;
   item: ReviewItem;
   chosen: number | undefined;
   general: boolean;
 }) {
+  const status = chosen === undefined ? "javob berilmagan" : chosen === item.correct ? "toʻgʻri" : "xato";
   return (
     <li className="answer">
+      <p className="answer-head">
+        {number}-savol: <span className={status === "toʻgʻri" ? "ok" : "error"}>{status}</span>
+      </p>
       {general && <p className="muted">{item.document}</p>}
       <p className="question-text">{question.text}</p>
       <ul>
@@ -224,7 +230,6 @@ function Answer({ question, item, chosen, general }: {
           );
         })}
       </ul>
-      {chosen === undefined && <p className="muted">Javob berilmagan.</p>}
       {item.explanation && <p className="muted">{item.explanation}</p>}
     </li>
   );
@@ -240,34 +245,22 @@ function Result({ title, general, session, review, onRestart, busy, error }: {
   error: string;
 }) {
   const byId = new Map(review.map((r) => [r.id, r]));
-  const items = session.questions.flatMap((question) => {
+  const items = session.questions.flatMap((question, n) => {
     const item = byId.get(question.id);
-    return item ? [{ question, item, chosen: session.answers[question.id], general }] : [];
+    return item ? [{ number: n + 1, question, item, chosen: session.answers[question.id], general }] : [];
   });
-  const right = items.filter((x) => x.chosen === x.item.correct);
-  const wrong = items.filter((x) => x.chosen !== x.item.correct);
+  const right = items.filter((x) => x.chosen === x.item.correct).length;
   return (
     <>
       <p className="muted">{title}</p>
-      <h1>{items.length} tadan {right.length} ta toʻgʻri</h1>
-      <p className="score">{items.length ? Math.round((right.length / items.length) * 100) : 0}%</p>
+      <h1>{items.length} tadan {right} ta toʻgʻri</h1>
+      <p className="score">{items.length ? Math.round((right / items.length) * 100) : 0}%</p>
       {error && <p className="error" role="alert">{error}</p>}
       <div className="row">
         <button onClick={onRestart} disabled={busy}>Qayta ishlash</button>
         <Link className="button secondary" href="/">Testlar roʻyxati</Link>
       </div>
-      {wrong.length > 0 && (
-        <section>
-          <h2>Xatolar va javobsiz savollar: {wrong.length} ta</h2>
-          <ol className="answers">{wrong.map((x) => <Answer key={x.question.id} {...x} />)}</ol>
-        </section>
-      )}
-      {right.length > 0 && (
-        <details>
-          <summary>Toʻgʻri javob berilganlar: {right.length} ta</summary>
-          <ol className="answers">{right.map((x) => <Answer key={x.question.id} {...x} />)}</ol>
-        </details>
-      )}
+      <ol className="answers">{items.map((x) => <Answer key={x.question.id} {...x} />)}</ol>
     </>
   );
 }
