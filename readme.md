@@ -19,7 +19,7 @@ Nomni `Hujjat nomi (sana, raqam)` ko'rinishida yozing: qavs ichi saytda alohida 
 `sozlamalar.json` faylida:
 
 - `rang_rejimi`: `auto`, `light`, `grey`, `green` yoki `dark`. Bu birinchi marta kirganlar uchun; foydalanuvchi sayt tepasidagi ikonka orqali boshqasini tanlasa, tanlovi uning brauzerida saqlanadi
-- `savol_soni`: testda nechta savol tushishi
+- `savol_soni`: testda nechta savol tushishi. `"hammasi"` deb yozilsa, hujjatdagi barcha savollar chiqadi
 - `daqiqa`: vaqt, masalan `30`. Vaqtsiz bo'lsa `null`
 - `boshqa_hujjatlar`: ro'yxatda ko'rsatilmagan yangi hujjatlar uchun
 

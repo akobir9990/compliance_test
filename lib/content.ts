@@ -25,9 +25,11 @@ function readJson(...path: string[]): Json {
 
 function readLimits(value: unknown, at: string): Limits {
   if (!isObject(value)) return fail(`sozlamalar.json: "${at}" yoʻq yoki notoʻgʻri`);
-  const { savol_soni: count, daqiqa: minutes } = value;
+  const { daqiqa: minutes } = value;
+  // "hammasi" — hujjatdagi barcha savollar (keyin har joyda Math.min bilan cheklanadi)
+  const count = value.savol_soni === "hammasi" ? Number.MAX_SAFE_INTEGER : value.savol_soni;
   if (!Number.isInteger(count) || (count as number) < 1)
-    return fail(`sozlamalar.json: "${at}" da "savol_soni" musbat butun son boʻlishi kerak`);
+    return fail(`sozlamalar.json: "${at}" da "savol_soni" musbat butun son yoki "hammasi" boʻlishi kerak`);
   if (minutes !== null && (!Number.isInteger(minutes) || (minutes as number) < 1))
     return fail(`sozlamalar.json: "${at}" da "daqiqa" musbat butun son yoki null (vaqtsiz) boʻlishi kerak`);
   return { count: count as number, minutes: minutes as number | null };
